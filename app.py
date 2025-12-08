@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Student Manager App"
+    return "Student Manager"
 
 if __name__=="__main__":
     app.run(debug=True)
